@@ -1,0 +1,11 @@
+C:\Students\AbsoluteValueProject\AbsoluteValue\bin\Debug\net9.0\AbsoluteValue.deps.json
+C:\Students\AbsoluteValueProject\AbsoluteValue\bin\Debug\net9.0\AbsoluteValue.dll
+C:\Students\AbsoluteValueProject\AbsoluteValue\bin\Debug\net9.0\AbsoluteValue.pdb
+C:\Students\AbsoluteValueProject\AbsoluteValue\obj\Debug\net9.0\AbsoluteValue.GeneratedMSBuildEditorConfig.editorconfig
+C:\Students\AbsoluteValueProject\AbsoluteValue\obj\Debug\net9.0\AbsoluteValue.AssemblyInfoInputs.cache
+C:\Students\AbsoluteValueProject\AbsoluteValue\obj\Debug\net9.0\AbsoluteValue.AssemblyInfo.cs
+C:\Students\AbsoluteValueProject\AbsoluteValue\obj\Debug\net9.0\AbsoluteValue.csproj.CoreCompileInputs.cache
+C:\Students\AbsoluteValueProject\AbsoluteValue\obj\Debug\net9.0\AbsoluteValue.dll
+C:\Students\AbsoluteValueProject\AbsoluteValue\obj\Debug\net9.0\refint\AbsoluteValue.dll
+C:\Students\AbsoluteValueProject\AbsoluteValue\obj\Debug\net9.0\AbsoluteValue.pdb
+C:\Students\AbsoluteValueProject\AbsoluteValue\obj\Debug\net9.0\ref\AbsoluteValue.dll
